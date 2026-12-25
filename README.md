@@ -2,6 +2,8 @@
 
 - 🌐 [https://vov.moe](https://vov.moe)
 
+- Update 2026.12.25: Due to my GitHub account being blocked—with no response from support despite a month of outreach—some repositories have been moved to [TomyJans](https://github.com/TomyJans) 
+
 ## GitHub Stats
 
 <div align="center">
